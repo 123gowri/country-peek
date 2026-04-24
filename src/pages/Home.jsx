@@ -11,6 +11,7 @@ function Home() {
       <p className="home__placeholder">
         Start searching to explore countries.
       </p>
+      <p>Learning GitHub PR</p>
     </div>
   );
 }
