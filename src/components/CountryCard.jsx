@@ -4,7 +4,7 @@ function CountryCard({ country }) {
   const { name, flags, population, region, capital, cca3 } = country
 
   return (
-    <Link to={`/country/${cca3}`} className="card">
+    <Link to={`/country/${country.cca3}`}>
       <img
         src={flags.svg}
         alt={`Flag of ${name.common}`}
